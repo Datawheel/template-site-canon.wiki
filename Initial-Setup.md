@@ -1,0 +1,2 @@
+For the development of a canon-site application, its necessary to follow the next steps:
+1.- Go to [@Datawheel/canon](https://github.com/Datawheel/canon/tree/master/packages/create-canon) and follow the instructions to set up a minimal initial instance of a canon app
